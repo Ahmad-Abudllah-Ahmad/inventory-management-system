@@ -5,9 +5,9 @@
   "description": "Al Umer Grocery - Comprehensive Inventory & POS Management System",
   "author": "Ahmad the AI Dev",
   "scripts": {
-    "dev": "node initiate && next dev",
-    "build": "node initiate && prisma generate && next build",
-    "start": "node initiate && next start",
+    "dev": "node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && prisma generate && next build",
+    "start": "node initiate && node initiate && next start",
     "lint": "next lint",
     "type-check": "tsc --noEmit",
     "db:generate": "prisma generate",
